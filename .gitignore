@@ -1,18 +1,10 @@
-# 虚拟环境
-.venv/
+# 虚拟环境文件夹
 venv/
-
-# 密钥与环境变量
+# 密钥文件，绝对不能上传
 .env
-
-# Python 缓存
+key.env
+# Python缓存文件
 __pycache__/
-*.py[cod]
-
-# 编辑器
+*.pyc
+# VSCode本地配置
 .vscode/
-.idea/
-
-# 系统文件
-Thumbs.db
-desktop.ini
